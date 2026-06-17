@@ -1,0 +1,1 @@
+console.log("M&K Land Management Website Loaded");
